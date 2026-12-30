@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="experiment10.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Experiment 10</title>
+</head>
+
+<body>
+    <h2>About Me</h2>
+    <p><strong>Name:</strong> Amey</p>
+    <p><strong>Section:</strong> CSE-2</p>
+    <p><strong>Admission No.:</strong> 2026B01010493</p>
+
+    <hr>
+    <div class="parent">
+        <div class="navbar">
+            <div class="title">
+                <h2>ShapEasy!</h2>
+            </div>
+            <div class="options">
+                <a href="">Home</a>
+                <a href="">Products</a>
+                <a href="">Categories</a>
+                <a href="">Deals</a>
+                <a href="">Deals</a>
+                <a href="">Contact</a>
+                <i id="bar" class="fa-solid fa-bars"></i>
+            </div>
+            <div class="options2">
+                <button>Cart <i class="fa-solid fa-cart-shopping"></i></button>
+                <a href="">Login</a>
+            </div>
+        </div>
+        <div class="hidden-nav">
+            <a href="">Home</a>
+            <a href="">Products</a>
+            <a href="">Categories</a>
+            <a href="">Deals</a>
+            <a href="">Deals</a>
+            <a href="">Contact</a>
+            <button>Cart <i class="fa-solid fa-cart-shopping"></i></button>
+            <a href="">Login</a>
+        </div>
+        <div>
+            <h1>Welcome to ShopEasy!</h1>
+            <p>Shop with some ease!</p>
+        </div>
+    </div>
+    <script>
+        const bar = document.querySelector("#bar");
+        const hiddenNav = document.querySelector(".hidden-nav");
+        let isVisible = false;
+        bar.addEventListener("click", () => {
+            hiddenNav.style.visibility = "visible";
+            isVisible = !isVisible;
+
+            if (isVisible) {
+                bar.addEventListener("click", () => {
+                    hiddenNav.style.visibility = "hidden";
+                });
+            } else {
+                bar.addEventListener("click", () => {
+                hiddenNav.style.visibility = "visible";
+        });
+            }
+        });
+
+    </script>
+</body>
+
+</html>

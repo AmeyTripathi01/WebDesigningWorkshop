@@ -1,0 +1,140 @@
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    flex-direction: row;
+}
+
+
+.navbar .options a{
+    color: white;
+    text-decoration: none;
+    transform: translateY(25px);
+
+}
+
+.hidden-nav{
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    right: 0px;
+    position: absolute;
+    background-color: black;
+    padding: 10px;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    gap: 10px;
+}
+
+.hidden-nav a{
+    color: white;
+    text-decoration: none;
+}
+
+.hidden-nav a:hover{
+    text-decoration: underline;
+}
+
+.hidden-nav button{
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.hidden-nav button:hover{
+    background-color: white;
+    color: black;
+    transition: .5s;
+}
+
+.navbar .options a:hover{
+    text-decoration: underline;
+}
+
+.navbar .options{
+    display: flex;
+    gap: 20px;
+}
+
+.navbar .options i{
+    display: none;
+}
+
+
+
+.navbar .options2 button{
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.navbar .options2 button:hover{
+    background-color: white;
+    color: black;
+    transition: .5s;
+}
+
+.navbar .options2 {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar .options2 a{
+    color: white;
+    text-decoration: none;
+    transform: translateY(25px);
+}
+
+.navbar .options2 a:hover{
+    text-decoration: underline;
+}
+
+@media (max-width : 773.33px){
+    .navbar{
+        font-size: 12px;
+        height: 70px;
+    }
+    .navbar .options a{
+        transform: translateY(25px);
+    }
+
+    .navbar .options2 button{
+        padding: 15px;
+        border-radius: 50%;
+    }
+
+}
+
+@media(max-width : 603.55px){
+    .navbar .options i{
+        display: flex;
+        visibility: visible;
+
+    }
+    .navbar .options {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .navbar .options i{
+        size: 30px;
+        cursor: pointer;
+    }
+    .navbar .options a{
+        visibility: hidden;
+    }
+    .navbar .options2 button{
+        visibility: hidden;
+    }
+}
